@@ -1,0 +1,19 @@
+Exclude paths for C:/Users/NIRS/Documents/MATLAB/AtlasViewer-2.44.0/Group/DataTree/
+REMOVED search paths for app C:/Users/NIRS/Documents/MATLAB/AtlasViewer-2.44.0/Group/DataTree/
+ADDED search paths for app C:/Users/NIRS/Documents/MATLAB/AtlasViewer-2.44.0/
+
+Running AtlasViewerGUI, (v2.44.0),  R2024a
+Running Utils, (v1.7.3),  R2024a
+Running DataTree, (v1.15.2),  R2024a
+
+============
+SYSTEM INFO:
+============
+Platform Arch  : PCWIN64
+RAM Total      : 8.3 GB
+RAM Free       : 1.1 GB
+HD Space Total : 253.0 GB
+HD Space Free  : 137.2 GB
+
+
+October 25, 2024, 00:47:57:  Setpaths completed on 

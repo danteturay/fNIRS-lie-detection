@@ -1,0 +1,28 @@
+Exclude paths for /Users/danteturay/Documents/MATLAB/homer2/PACKAGES/AtlasViewerGUI/
+Exclude paths for /Users/danteturay/Documents/MATLAB/AtlasViewer-2.44.0/Group/DataTree/
+Exclude paths for /Users/danteturay/Documents/MATLAB/homer2/
+REMOVED search paths for app /Users/danteturay/Documents/MATLAB/homer2/PACKAGES/AtlasViewerGUI/
+REMOVED search paths for app /Users/danteturay/Documents/MATLAB/AtlasViewer-2.44.0/Group/DataTree/
+REMOVED search paths for app /Users/danteturay/Documents/MATLAB/homer2/
+chmod 755 /Users/danteturay/Documents/MATLAB/AtlasViewer-2.44.0/ForwardModel/tMCimg/bin//*
+chmod 755 /Users/danteturay/Documents/MATLAB/AtlasViewer-2.44.0/ForwardModel/tMCimg/bin/Darwin//*
+chmod 755 /Users/danteturay/Documents/MATLAB/AtlasViewer-2.44.0/ForwardModel/tMCimg/bin/Linux//*
+chmod 755 /Users/danteturay/Documents/MATLAB/AtlasViewer-2.44.0/ForwardModel/tMCimg/bin/Win//*
+chmod 755 /Users/danteturay/Documents/MATLAB/AtlasViewer-2.44.0/iso2mesh/bin//*
+ADDED search paths for app /Users/danteturay/Documents/MATLAB/AtlasViewer-2.44.0/
+
+Running AtlasViewerGUI, (v2.44.0),  R2024b
+Running Utils, (v1.7.3),  R2024b
+Running DataTree, (v1.15.2),  R2024b
+
+============
+SYSTEM INFO:
+============
+Platform Arch  : MACA64
+RAM Total      : Not available on this platform
+RAM Free       : Not available on this platform
+HD Space Total : 494.4 GB
+HD Space Free  : 156.8 GB
+
+
+November 20, 2024, 16:00:44:  Setpaths completed on 
